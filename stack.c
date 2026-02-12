@@ -88,7 +88,7 @@ int stack_pop(struct stack *s, int *dst) {
     if (s->height == 0) {
         return -1;
     }
-    if(s->height <=  s->capacity/4 || s->capacity == 2 ){
+    if(s->height <=  s->capacity/4 && s->capacity > 2 ){
         resizing(s,1);
     }
     s->height--;
@@ -183,6 +183,9 @@ stack_print(s);
                
         stack_print(s);
         stack_pop(s, &value);
+          stack_print(s);
+             
+            
     
     stack_free(s);
     printf("\nDone!!\n");
