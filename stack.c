@@ -182,6 +182,7 @@ stack_print(s);
                   stack_pop(s, &value);
                
         stack_print(s);
+        stack_pop(s, &value);
     
     stack_free(s);
     printf("\nDone!!\n");
